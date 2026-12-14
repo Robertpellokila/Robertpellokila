@@ -207,33 +207,6 @@ console.log("Hello World! 👋");
   
     <td width="50%" valign="top">
       <h3>
-        <a href="https://github.com/Robertpellokila/kelompok-3">✦ kelompok-3</a>
-      </h3>
-
-      <p>No description provided yet.</p>
-
-      <p>
-        <img src="https://img.shields.io/badge/LATEST-0891b2?style=flat-square" alt="LATEST" />
-        <img src="https://img.shields.io/badge/HTML-e34c26?style=flat-square" alt="HTML" />
-      </p>
-
-      <p>
-        <img src="https://img.shields.io/github/stars/Robertpellokila/kelompok-3?style=flat-square&color=f59e0b&label=stars" alt="Stars" />
-        <img src="https://img.shields.io/github/forks/Robertpellokila/kelompok-3?style=flat-square&color=64748b&label=forks" alt="Forks" />
-      </p>
-
-      <p></p>
-
-      <p>
-        <a href="https://github.com/Robertpellokila/kelompok-3">
-          <strong>Explore Repository →</strong>
-        </a>
-      </p>
-    </td>
-  </tr>
-<tr>
-    <td width="50%" valign="top">
-      <h3>
         <a href="https://github.com/Robertpellokila/KriyaLoka">✦ KriyaLoka</a>
       </h3>
 
@@ -253,6 +226,33 @@ console.log("Hello World! 👋");
 
       <p>
         <a href="https://github.com/Robertpellokila/KriyaLoka">
+          <strong>Explore Repository →</strong>
+        </a>
+      </p>
+    </td>
+  </tr>
+<tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/Robertpellokila/kelompok-3">✦ kelompok-3</a>
+      </h3>
+
+      <p>No description provided yet.</p>
+
+      <p>
+        <img src="https://img.shields.io/badge/LATEST-0891b2?style=flat-square" alt="LATEST" />
+        <img src="https://img.shields.io/badge/HTML-e34c26?style=flat-square" alt="HTML" />
+      </p>
+
+      <p>
+        <img src="https://img.shields.io/github/stars/Robertpellokila/kelompok-3?style=flat-square&color=f59e0b&label=stars" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/Robertpellokila/kelompok-3?style=flat-square&color=64748b&label=forks" alt="Forks" />
+      </p>
+
+      <p></p>
+
+      <p>
+        <a href="https://github.com/Robertpellokila/kelompok-3">
           <strong>Explore Repository →</strong>
         </a>
       </p>
